@@ -1,0 +1,21 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "https://origin.adit.web.id/$1",
+      "transforms": [
+        {
+          "type": "request.headers",
+          "op": "set",
+          "target": {
+            "key": "x-origin-secret"
+          },
+          "args": "$ORIGIN_SECRET",
+          "env": ["818545288902f98ce8e296c967cc904a04fc42b4424d7aa74f4f0f761b2395fe"]
+        }
+      ]
+    }
+  ]
+}
