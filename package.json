@@ -1,8 +1,0 @@
-{
-  "name": "adit-vercel-proxy",
-  "version": "1.0.0",
-  "type": "commonjs",
-  "dependencies": {
-    "express": "^5.1.0"
-  }
-}
